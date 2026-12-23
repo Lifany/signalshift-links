@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignalShift — AI &amp; Tech Tools We Recommend</title>
+  <meta name="description" content="Daily AI & tech news without the hype. Tools and resources recommended by SignalShift (@thesignalshift).">
+  <style>
+    :root {
+      --bg: #FAF8F3;
+      --ink: #18181B;
+      --muted: #52525B;
+      --border: #E5E0D5;
+      --blue: #2563EB;
+      --blue-soft: #DBEAFE;
+      --amber-soft: #FEF3C7;
+      --amber: #B45309;
+      --mint-soft: #DCFCE7;
+      --mint: #15803D;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100dvh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 90% 10%, rgba(37, 99, 235, 0.08), transparent 40%),
+        radial-gradient(circle at 10% 90%, rgba(245, 158, 11, 0.09), transparent 40%),
+        radial-gradient(#DDD8CC 1.4px, transparent 1.4px);
+      background-size: 100% 100%, 100% 100%, 26px 26px;
+      color: var(--ink);
+      font-family: "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 18px 56px;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    header {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 8px 24px rgba(24, 24, 27, 0.12);
+      object-fit: cover;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    h1 span { color: var(--blue); }
+    .tagline {
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--muted);
+      max-width: 390px;
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-top: 6px;
+      padding-left: 4px;
+    }
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      color: inherit;
+      background: #FFFFFF;
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 22px rgba(24, 24, 27, 0.06);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .card:hover, .card:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--blue);
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.14);
+      outline: none;
+    }
+    .card-featured {
+      border-color: #93C5FD;
+      background: linear-gradient(135deg, #FFFFFF 60%, #EFF6FF 100%);
+    }
+    .icon {
+      min-width: 52px;
+      height: 52px;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      background: var(--blue-soft);
+    }
+    .icon-amber { background: var(--amber-soft); }
+    .icon-mint { background: var(--mint-soft); }
+    .card-body { flex: 1; min-width: 0; }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      margin-bottom: 5px;
+    }
+    .card-title {
+      font-size: 17px;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .card-desc {
+      margin-top: 4px;
+      font-size: 14px;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+    .arrow {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--blue);
+    }
+    .social-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 14px;
+      border-radius: 14px;
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      transition: border-color 0.15s ease;
+    }
+    .social-btn:hover, .social-btn:focus-visible {
+      border-color: var(--ink);
+      outline: none;
+    }
+    footer {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #71717A;
+      padding: 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="avatar" src="./avatar.jpg" alt="SignalShift Logo">
+      <h1>Signal<span>Shift</span></h1>
+      <p class="tagline">Daily AI &amp; tech news without the hype. Here are the AI tools we test and recommend.</p>
+    </header>
+
+    <div class="section-label">Featured AI Tool</div>
+
+    <a class="card card-featured" href="https://try.elevenlabs.io/tpt5mglijsqf" target="_blank" rel="noopener noreferrer sponsored">
+      <div class="icon">🎙️</div>
+      <div class="card-body">
+        <span class="pill">TOP PICK • FREE TIER</span>
+        <div class="card-title">ElevenLabs — Realistic AI Voices</div>
+        <div class="card-desc">Studio-grade AI voiceovers, narration, and audio cloning for creators &amp; teams. Try it free.</div>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+
+    <div class="section-label">Follow SignalShift</div>
+
+    <div class="social-row">
+      <a class="social-btn" href="https://www.instagram.com/thesignalshift/" target="_blank" rel="noopener noreferrer">
+        <span>📸</span> Instagram
+      </a>
+      <a class="social-btn" href="https://www.facebook.com/profile.php?id=61597393635879" target="_blank" rel="noopener noreferrer">
+        <span>📘</span> Facebook
+      </a>
+    </div>
+
+    <footer>
+      Disclosure: Some links on this page are affiliate links. If you sign up through them, SignalShift may earn a small commission at no extra cost to you.
+    </footer>
+  </main>
+</body>
+</html>
